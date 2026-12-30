@@ -13,9 +13,9 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - name: Install Flet
-        run: pip install flet==0.25.2
+        run: pip install flet
       - name: Build APK
-        run: yes | flet build apk --verbose
+        run: flet build apk --verbose
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
