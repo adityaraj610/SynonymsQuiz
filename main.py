@@ -1,3 +1,4 @@
+
 import flet as ft
 import random
 
@@ -79,7 +80,7 @@ def main(page: ft.Page):
         ft.Text("SYNONYMS QUIZ", size=32, weight=ft.FontWeight.BOLD),
         question_text,
         answer_field,
-        ft.FilledButton("Submit", on_click=check_answer),
+        ft.FilledButton(content=ft.Text("Submit"), on_click=check_answer),
         result_text,
         score_text,
     )
