@@ -84,4 +84,4 @@ def main(page: ft.Page):
         score_text,
     )
 
-ft.app(target=main)
+ft.run(main)
