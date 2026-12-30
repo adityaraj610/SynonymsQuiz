@@ -79,7 +79,7 @@ def main(page: ft.Page):
         ft.Text("SYNONYMS QUIZ", size=32, weight=ft.FontWeight.BOLD),
         question_text,
         answer_field,
-        ft.ElevatedButton("Submit", on_click=check_answer),
+        ft.FilledButton("Submit", on_click=check_answer),
         result_text,
         score_text,
     )
